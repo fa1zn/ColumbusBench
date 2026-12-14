@@ -1,0 +1,16 @@
+SOC,Role,Jobs,Statements,Linked,Workflows,Weight,Workflow_IDs,BLS
+11-1021,General and operations managers,29070,17,3,5,0.1795774647887324,W04 W06 W15 W16 W17,https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001814000000011102101?startyear=2025&endyear=2025
+43-4051,Customer service representatives,18550,13,3,2,0.1145910551025451,W07 W08,https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001814000000043405101?startyear=2025&endyear=2025
+43-9061,General office clerks,18110,20,3,2,0.11187299234000495,W09 W10,https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001814000000043906101?startyear=2025&endyear=2025
+13-2011,Accountants and auditors,11410,29,4,5,0.0704843093649617,W01 W02 W03 W15 W17,https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001814000000013201101?startyear=2025&endyear=2025
+13-1199,Other business operations specialists,10040,92,0,0,0,,https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001814000000013119901?startyear=2025&endyear=2025
+15-1252,Software developers,9880,17,2,2,0.06103286384976526,W19 W20,https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001814000000015125201?startyear=2025&endyear=2025
+43-6014,Administrative assistants,9570,31,2,2,0.059117865085248335,W09 W10,https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001814000000043601401?startyear=2025&endyear=2025
+43-1011,Office support supervisors,9480,28,5,5,0.05856189770200148,W04 W06 W07 W17 W21,https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001814000000043101101?startyear=2025&endyear=2025
+43-3031,Bookkeeping and accounting clerks,9000,28,3,3,0.05559673832468495,W01 W02 W03,https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001814000000043303101?startyear=2025&endyear=2025
+41-4012,Wholesale and manufacturing sales reps,8900,18,2,2,0.05497899678774401,W11 W12,https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001814000000041401201?startyear=2025&endyear=2025
+41-3091,Service sales reps,8350,15,2,2,0.051581418334568814,W11 W12,https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001814000000041309101?startyear=2025&endyear=2025
+13-1111,Management analysts,7840,11,3,2,0.04843093649617,W16 W21,https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001814000000013111101?startyear=2025&endyear=2025
+13-1071,Human resources specialists,7740,26,3,2,0.04781319495922906,W13 W14,https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001814000000013107101?startyear=2025&endyear=2025
+13-1082,Project management specialists,7680,20,4,3,0.04744255003706449,W04 W10 W18,https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001814000000013108201?startyear=2025&endyear=2025
+43-5071,Shipping and inventory clerks,6300,11,2,2,0.038917716827279465,W05 W06,https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001814000000043507101?startyear=2025&endyear=2025

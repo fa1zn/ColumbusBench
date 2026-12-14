@@ -1,0 +1,757 @@
+Model,Case,Outcome,Limit,Output,Empty
+GPT-6.3 Astra,W01A,pass,4096,453,False
+GPT-6.3 Astra,W01B,pass,4096,534,False
+GPT-6.3 Astra,W02A,pass,4096,360,False
+GPT-6.3 Astra,W02B,output_limit,8192,8192,False
+GPT-6.3 Astra,W03A,pass,4096,297,False
+GPT-6.3 Astra,W03B,output_limit,8192,8192,False
+GPT-6.3 Astra,W04A,output_limit,8192,8192,False
+GPT-6.3 Astra,W04B,output_limit,8192,8192,False
+GPT-6.3 Astra,W05A,pass,4096,820,False
+GPT-6.3 Astra,W05B,pass,8192,3885,False
+GPT-6.3 Astra,W06A,pass,4096,388,False
+GPT-6.3 Astra,W06B,pass,8192,6504,False
+GPT-6.3 Astra,W07A,pass,2048,110,False
+GPT-6.3 Astra,W07B,pass,2048,54,False
+GPT-6.3 Astra,W08A,pass,2048,160,False
+GPT-6.3 Astra,W08B,pass,2048,205,False
+GPT-6.3 Astra,W09A,pass,4096,318,False
+GPT-6.3 Astra,W09B,pass,4096,654,False
+GPT-6.3 Astra,W10A,pass,4096,38,False
+GPT-6.3 Astra,W10B,pass,4096,9,False
+GPT-6.3 Astra,W11A,pass,2048,60,False
+GPT-6.3 Astra,W11B,pass,2048,74,False
+GPT-6.3 Astra,W12A,pass,2048,76,False
+GPT-6.3 Astra,W12B,pass,2048,52,False
+GPT-6.3 Astra,W13A,pass,4096,426,False
+GPT-6.3 Astra,W13B,output_limit,4096,4096,False
+GPT-6.3 Astra,W14A,output_limit,4096,4096,False
+GPT-6.3 Astra,W14B,pass,8192,1435,False
+GPT-6.3 Astra,W15A,output_limit,8192,8192,False
+GPT-6.3 Astra,W15B,pass,4096,2896,False
+GPT-6.3 Astra,W16A,output_limit,8192,8192,False
+GPT-6.3 Astra,W16B,output_limit,8192,8192,False
+GPT-6.3 Astra,W17A,output_limit,8192,8192,False
+GPT-6.3 Astra,W17B,output_limit,8192,8192,False
+GPT-6.3 Astra,W18A,output_limit,8192,8192,False
+GPT-6.3 Astra,W18B,output_limit,8192,8192,False
+GPT-6.3 Astra,W19A,pass,4096,82,False
+GPT-6.3 Astra,W19B,pass,8192,1411,False
+GPT-6.3 Astra,W20A,pass,4096,476,False
+GPT-6.3 Astra,W20B,pass,4096,514,False
+GPT-6.3 Astra,W21A,fail,8192,2238,False
+GPT-6.3 Astra,W21B,pass,8192,7926,False
+GPT-6.2 Sol,W01A,pass,4096,660,False
+GPT-6.2 Sol,W01B,pass,4096,534,False
+GPT-6.2 Sol,W02A,pass,4096,495,False
+GPT-6.2 Sol,W02B,pass,8192,5431,False
+GPT-6.2 Sol,W03A,pass,4096,352,False
+GPT-6.2 Sol,W03B,output_limit,8192,8192,False
+GPT-6.2 Sol,W04A,pass,8192,6819,False
+GPT-6.2 Sol,W04B,pass,8192,7369,False
+GPT-6.2 Sol,W05A,pass,4096,1533,False
+GPT-6.2 Sol,W05B,pass,8192,2461,False
+GPT-6.2 Sol,W06A,pass,4096,388,False
+GPT-6.2 Sol,W06B,pass,8192,4036,False
+GPT-6.2 Sol,W07A,pass,2048,155,False
+GPT-6.2 Sol,W07B,pass,2048,83,False
+GPT-6.2 Sol,W08A,pass,2048,213,False
+GPT-6.2 Sol,W08B,pass,2048,261,False
+GPT-6.2 Sol,W09A,pass,4096,385,False
+GPT-6.2 Sol,W09B,pass,4096,654,False
+GPT-6.2 Sol,W10A,pass,4096,55,False
+GPT-6.2 Sol,W10B,pass,4096,9,False
+GPT-6.2 Sol,W11A,pass,2048,84,False
+GPT-6.2 Sol,W11B,pass,2048,97,False
+GPT-6.2 Sol,W12A,fail,2048,75,False
+GPT-6.2 Sol,W12B,pass,2048,75,False
+GPT-6.2 Sol,W13A,pass,4096,426,False
+GPT-6.2 Sol,W13B,pass,4096,2331,False
+GPT-6.2 Sol,W14A,pass,4096,1762,False
+GPT-6.2 Sol,W14B,pass,8192,1170,False
+GPT-6.2 Sol,W15A,pass,8192,5308,False
+GPT-6.2 Sol,W15B,pass,4096,2582,False
+GPT-6.2 Sol,W16A,output_limit,8192,8192,False
+GPT-6.2 Sol,W16B,output_limit,8192,8192,False
+GPT-6.2 Sol,W17A,fail,8192,6002,False
+GPT-6.2 Sol,W17B,output_limit,8192,8192,False
+GPT-6.2 Sol,W18A,fail,8192,8096,False
+GPT-6.2 Sol,W18B,output_limit,8192,8192,False
+GPT-6.2 Sol,W19A,pass,4096,82,False
+GPT-6.2 Sol,W19B,pass,8192,1209,False
+GPT-6.2 Sol,W20A,pass,4096,372,False
+GPT-6.2 Sol,W20B,pass,4096,524,False
+GPT-6.2 Sol,W21A,fail,8192,1410,False
+GPT-6.2 Sol,W21B,pass,8192,7485,False
+GPT-6.1 Terra,W01A,pass,4096,696,False
+GPT-6.1 Terra,W01B,pass,4096,534,False
+GPT-6.1 Terra,W02A,pass,4096,448,False
+GPT-6.1 Terra,W02B,pass,8192,4396,False
+GPT-6.1 Terra,W03A,pass,4096,575,False
+GPT-6.1 Terra,W03B,output_limit,8192,8192,False
+GPT-6.1 Terra,W04A,pass,8192,6393,False
+GPT-6.1 Terra,W04B,pass,8192,8063,False
+GPT-6.1 Terra,W05A,pass,4096,1764,False
+GPT-6.1 Terra,W05B,pass,8192,4407,False
+GPT-6.1 Terra,W06A,pass,4096,632,False
+GPT-6.1 Terra,W06B,pass,8192,5811,False
+GPT-6.1 Terra,W07A,pass,2048,171,False
+GPT-6.1 Terra,W07B,pass,2048,81,False
+GPT-6.1 Terra,W08A,pass,2048,185,False
+GPT-6.1 Terra,W08B,pass,2048,233,False
+GPT-6.1 Terra,W09A,pass,4096,573,False
+GPT-6.1 Terra,W09B,pass,4096,758,False
+GPT-6.1 Terra,W10A,pass,4096,150,False
+GPT-6.1 Terra,W10B,pass,4096,23,False
+GPT-6.1 Terra,W11A,pass,2048,70,False
+GPT-6.1 Terra,W11B,pass,2048,55,False
+GPT-6.1 Terra,W12A,pass,2048,122,False
+GPT-6.1 Terra,W12B,pass,2048,96,False
+GPT-6.1 Terra,W13A,pass,4096,426,False
+GPT-6.1 Terra,W13B,output_limit,4096,4096,False
+GPT-6.1 Terra,W14A,pass,4096,2244,False
+GPT-6.1 Terra,W14B,pass,8192,980,False
+GPT-6.1 Terra,W15A,pass,8192,6555,False
+GPT-6.1 Terra,W15B,pass,4096,2068,False
+GPT-6.1 Terra,W16A,fail,8192,7045,False
+GPT-6.1 Terra,W16B,output_limit,8192,8192,False
+GPT-6.1 Terra,W17A,fail,8192,6200,False
+GPT-6.1 Terra,W17B,output_limit,8192,8192,False
+GPT-6.1 Terra,W18A,fail,8192,7078,False
+GPT-6.1 Terra,W18B,output_limit,8192,8192,False
+GPT-6.1 Terra,W19A,pass,4096,82,False
+GPT-6.1 Terra,W19B,pass,8192,2309,False
+GPT-6.1 Terra,W20A,pass,4096,764,False
+GPT-6.1 Terra,W20B,pass,4096,823,False
+GPT-6.1 Terra,W21A,fail,8192,2034,False
+GPT-6.1 Terra,W21B,pass,8192,7108,False
+GPT-6 Luna,W01A,pass,4096,1451,False
+GPT-6 Luna,W01B,pass,4096,1252,False
+GPT-6 Luna,W02A,pass,4096,1547,False
+GPT-6 Luna,W02B,fail,8192,4381,False
+GPT-6 Luna,W03A,pass,4096,1763,False
+GPT-6 Luna,W03B,output_limit,8192,8192,False
+GPT-6 Luna,W04A,pass,8192,7661,False
+GPT-6 Luna,W04B,output_limit,8192,8192,False
+GPT-6 Luna,W05A,fail,4096,2662,False
+GPT-6 Luna,W05B,pass,8192,3806,False
+GPT-6 Luna,W06A,fail,4096,1606,False
+GPT-6 Luna,W06B,pass,8192,6470,False
+GPT-6 Luna,W07A,pass,2048,238,False
+GPT-6 Luna,W07B,pass,2048,225,False
+GPT-6 Luna,W08A,pass,2048,320,False
+GPT-6 Luna,W08B,fail,2048,338,False
+GPT-6 Luna,W09A,pass,4096,1759,False
+GPT-6 Luna,W09B,fail,4096,1155,False
+GPT-6 Luna,W10A,pass,4096,647,False
+GPT-6 Luna,W10B,pass,4096,61,False
+GPT-6 Luna,W11A,pass,2048,76,False
+GPT-6 Luna,W11B,pass,2048,124,False
+GPT-6 Luna,W12A,pass,2048,230,False
+GPT-6 Luna,W12B,fail,2048,89,False
+GPT-6 Luna,W13A,pass,4096,421,False
+GPT-6 Luna,W13B,fail,4096,3359,False
+GPT-6 Luna,W14A,pass,4096,3018,False
+GPT-6 Luna,W14B,pass,8192,1745,False
+GPT-6 Luna,W15A,fail,8192,7751,False
+GPT-6 Luna,W15B,pass,4096,2746,False
+GPT-6 Luna,W16A,output_limit,8192,8192,False
+GPT-6 Luna,W16B,output_limit,8192,8192,False
+GPT-6 Luna,W17A,fail,8192,7744,False
+GPT-6 Luna,W17B,output_limit,8192,8192,False
+GPT-6 Luna,W18A,output_limit,8192,8192,False
+GPT-6 Luna,W18B,output_limit,8192,8192,False
+GPT-6 Luna,W19A,pass,4096,164,False
+GPT-6 Luna,W19B,pass,8192,2522,False
+GPT-6 Luna,W20A,pass,4096,794,False
+GPT-6 Luna,W20B,fail,4096,980,False
+GPT-6 Luna,W21A,fail,8192,3166,False
+GPT-6 Luna,W21B,pass,8192,6907,False
+Claude Opus 5.5,W01A,pass,4096,1390,False
+Claude Opus 5.5,W01B,pass,4096,1286,False
+Claude Opus 5.5,W02A,pass,4096,1467,False
+Claude Opus 5.5,W02B,output_limit,8192,8192,False
+Claude Opus 5.5,W03A,pass,4096,1428,False
+Claude Opus 5.5,W03B,output_limit,8192,8192,True
+Claude Opus 5.5,W04A,output_limit,8192,8192,True
+Claude Opus 5.5,W04B,output_limit,8192,8192,False
+Claude Opus 5.5,W05A,pass,4096,3549,False
+Claude Opus 5.5,W05B,pass,8192,4787,False
+Claude Opus 5.5,W06A,pass,4096,1663,False
+Claude Opus 5.5,W06B,pass,8192,6431,False
+Claude Opus 5.5,W07A,pass,2048,399,False
+Claude Opus 5.5,W07B,pass,2048,204,False
+Claude Opus 5.5,W08A,pass,2048,498,False
+Claude Opus 5.5,W08B,pass,2048,674,False
+Claude Opus 5.5,W09A,pass,4096,1215,False
+Claude Opus 5.5,W09B,pass,4096,1717,False
+Claude Opus 5.5,W10A,pass,4096,453,False
+Claude Opus 5.5,W10B,pass,4096,63,False
+Claude Opus 5.5,W11A,pass,2048,95,False
+Claude Opus 5.5,W11B,pass,2048,132,False
+Claude Opus 5.5,W12A,pass,2048,180,False
+Claude Opus 5.5,W12B,pass,2048,231,False
+Claude Opus 5.5,W13A,pass,4096,695,False
+Claude Opus 5.5,W13B,fail,4096,2435,False
+Claude Opus 5.5,W14A,output_limit,4096,4096,False
+Claude Opus 5.5,W14B,pass,8192,2590,False
+Claude Opus 5.5,W15A,output_limit,8192,8192,False
+Claude Opus 5.5,W15B,pass,4096,2196,False
+Claude Opus 5.5,W16A,output_limit,8192,8192,False
+Claude Opus 5.5,W16B,output_limit,8192,8192,True
+Claude Opus 5.5,W17A,output_limit,8192,8192,False
+Claude Opus 5.5,W17B,output_limit,8192,8192,False
+Claude Opus 5.5,W18A,fail,8192,7718,False
+Claude Opus 5.5,W18B,output_limit,8192,8192,True
+Claude Opus 5.5,W19A,pass,4096,120,False
+Claude Opus 5.5,W19B,pass,8192,3643,False
+Claude Opus 5.5,W20A,pass,4096,1742,False
+Claude Opus 5.5,W20B,pass,4096,1371,False
+Claude Opus 5.5,W21A,pass,8192,4724,False
+Claude Opus 5.5,W21B,output_limit,8192,8192,False
+Claude Sonnet 5.5,W01A,pass,4096,1682,False
+Claude Sonnet 5.5,W01B,pass,4096,1454,False
+Claude Sonnet 5.5,W02A,pass,4096,1741,False
+Claude Sonnet 5.5,W02B,output_limit,8192,8192,False
+Claude Sonnet 5.5,W03A,pass,4096,2128,False
+Claude Sonnet 5.5,W03B,output_limit,8192,8192,True
+Claude Sonnet 5.5,W04A,output_limit,8192,8192,True
+Claude Sonnet 5.5,W04B,output_limit,8192,8192,False
+Claude Sonnet 5.5,W05A,fail,4096,4077,False
+Claude Sonnet 5.5,W05B,pass,8192,4232,False
+Claude Sonnet 5.5,W06A,pass,4096,2673,False
+Claude Sonnet 5.5,W06B,pass,8192,7301,False
+Claude Sonnet 5.5,W07A,fail,2048,231,False
+Claude Sonnet 5.5,W07B,pass,2048,195,False
+Claude Sonnet 5.5,W08A,pass,2048,457,False
+Claude Sonnet 5.5,W08B,pass,2048,353,False
+Claude Sonnet 5.5,W09A,fail,4096,1582,False
+Claude Sonnet 5.5,W09B,pass,4096,1707,False
+Claude Sonnet 5.5,W10A,pass,4096,545,False
+Claude Sonnet 5.5,W10B,pass,4096,14,False
+Claude Sonnet 5.5,W11A,pass,2048,94,False
+Claude Sonnet 5.5,W11B,pass,2048,133,False
+Claude Sonnet 5.5,W12A,pass,2048,153,False
+Claude Sonnet 5.5,W12B,pass,2048,109,False
+Claude Sonnet 5.5,W13A,pass,4096,663,False
+Claude Sonnet 5.5,W13B,pass,4096,3141,False
+Claude Sonnet 5.5,W14A,pass,4096,3962,False
+Claude Sonnet 5.5,W14B,pass,8192,2362,False
+Claude Sonnet 5.5,W15A,output_limit,8192,8192,False
+Claude Sonnet 5.5,W15B,pass,4096,2337,False
+Claude Sonnet 5.5,W16A,output_limit,8192,8192,False
+Claude Sonnet 5.5,W16B,output_limit,8192,8192,True
+Claude Sonnet 5.5,W17A,output_limit,8192,8192,False
+Claude Sonnet 5.5,W17B,output_limit,8192,8192,True
+Claude Sonnet 5.5,W18A,output_limit,8192,8192,False
+Claude Sonnet 5.5,W18B,output_limit,8192,8192,True
+Claude Sonnet 5.5,W19A,pass,4096,120,False
+Claude Sonnet 5.5,W19B,pass,8192,3286,False
+Claude Sonnet 5.5,W20A,pass,4096,1941,False
+Claude Sonnet 5.5,W20B,pass,4096,1366,False
+Claude Sonnet 5.5,W21A,pass,8192,4427,False
+Claude Sonnet 5.5,W21B,output_limit,8192,8192,True
+Claude Haiku 5.5,W01A,pass,4096,3500,False
+Claude Haiku 5.5,W01B,pass,4096,3973,False
+Claude Haiku 5.5,W02A,output_limit,4096,4096,True
+Claude Haiku 5.5,W02B,output_limit,8192,8192,False
+Claude Haiku 5.5,W03A,pass,4096,4086,False
+Claude Haiku 5.5,W03B,output_limit,8192,8192,True
+Claude Haiku 5.5,W04A,output_limit,8192,8192,True
+Claude Haiku 5.5,W04B,output_limit,8192,8192,True
+Claude Haiku 5.5,W05A,output_limit,4096,4096,True
+Claude Haiku 5.5,W05B,output_limit,8192,8192,False
+Claude Haiku 5.5,W06A,output_limit,4096,4096,True
+Claude Haiku 5.5,W06B,output_limit,8192,8192,False
+Claude Haiku 5.5,W07A,pass,2048,558,False
+Claude Haiku 5.5,W07B,pass,2048,403,False
+Claude Haiku 5.5,W08A,pass,2048,891,False
+Claude Haiku 5.5,W08B,pass,2048,800,False
+Claude Haiku 5.5,W09A,pass,4096,3435,False
+Claude Haiku 5.5,W09B,pass,4096,3740,False
+Claude Haiku 5.5,W10A,pass,4096,1278,False
+Claude Haiku 5.5,W10B,pass,4096,141,False
+Claude Haiku 5.5,W11A,pass,2048,228,False
+Claude Haiku 5.5,W11B,pass,2048,329,False
+Claude Haiku 5.5,W12A,fail,2048,510,False
+Claude Haiku 5.5,W12B,pass,2048,329,False
+Claude Haiku 5.5,W13A,pass,4096,888,False
+Claude Haiku 5.5,W13B,output_limit,4096,4096,False
+Claude Haiku 5.5,W14A,pass,4096,3419,False
+Claude Haiku 5.5,W14B,pass,8192,4969,False
+Claude Haiku 5.5,W15A,output_limit,8192,8192,True
+Claude Haiku 5.5,W15B,pass,4096,2085,False
+Claude Haiku 5.5,W16A,output_limit,8192,8192,True
+Claude Haiku 5.5,W16B,output_limit,8192,8192,True
+Claude Haiku 5.5,W17A,output_limit,8192,8192,True
+Claude Haiku 5.5,W17B,output_limit,8192,8192,True
+Claude Haiku 5.5,W18A,output_limit,8192,8192,True
+Claude Haiku 5.5,W18B,output_limit,8192,8192,True
+Claude Haiku 5.5,W19A,pass,4096,426,False
+Claude Haiku 5.5,W19B,pass,8192,2760,False
+Claude Haiku 5.5,W20A,pass,4096,1395,False
+Claude Haiku 5.5,W20B,pass,4096,1440,False
+Claude Haiku 5.5,W21A,fail,8192,8025,False
+Claude Haiku 5.5,W21B,output_limit,8192,8192,True
+Grok 4.7,W01A,output_limit,4096,4096,True
+Grok 4.7,W01B,output_limit,4096,4096,True
+Grok 4.7,W02A,output_limit,4096,4096,True
+Grok 4.7,W02B,fail,8192,62,False
+Grok 4.7,W03A,output_limit,4096,4096,True
+Grok 4.7,W03B,fail,8192,186,False
+Grok 4.7,W04A,output_limit,8192,8192,True
+Grok 4.7,W04B,output_limit,8192,8192,True
+Grok 4.7,W05A,output_limit,4096,4096,True
+Grok 4.7,W05B,fail,8192,210,False
+Grok 4.7,W06A,output_limit,4096,4096,True
+Grok 4.7,W06B,fail,8192,879,False
+Grok 4.7,W07A,pass,2048,1061,False
+Grok 4.7,W07B,pass,2048,1133,False
+Grok 4.7,W08A,pass,2048,1612,False
+Grok 4.7,W08B,pass,2048,1188,False
+Grok 4.7,W09A,output_limit,4096,4096,True
+Grok 4.7,W09B,output_limit,4096,4096,True
+Grok 4.7,W10A,pass,4096,2714,False
+Grok 4.7,W10B,pass,4096,169,False
+Grok 4.7,W11A,pass,2048,395,False
+Grok 4.7,W11B,pass,2048,503,False
+Grok 4.7,W12A,pass,2048,1050,False
+Grok 4.7,W12B,pass,2048,805,False
+Grok 4.7,W13A,pass,4096,886,False
+Grok 4.7,W13B,output_limit,4096,4096,True
+Grok 4.7,W14A,pass,4096,2540,False
+Grok 4.7,W14B,pass,8192,6037,False
+Grok 4.7,W15A,fail,8192,213,False
+Grok 4.7,W15B,output_limit,4096,4096,True
+Grok 4.7,W16A,fail,8192,57,False
+Grok 4.7,W16B,fail,8192,5410,False
+Grok 4.7,W17A,fail,8192,198,False
+Grok 4.7,W17B,fail,8192,154,False
+Grok 4.7,W18A,fail,8192,88,False
+Grok 4.7,W18B,fail,8192,647,False
+Grok 4.7,W19A,pass,4096,1420,False
+Grok 4.7,W19B,pass,8192,4109,False
+Grok 4.7,W20A,fail,4096,157,False
+Grok 4.7,W20B,output_limit,4096,4096,True
+Grok 4.7,W21A,output_limit,8192,8192,True
+Grok 4.7,W21B,output_limit,8192,8192,True
+NVIDIA Nemotron 3 Super 120B A12B,W01A,fail,4096,649,False
+NVIDIA Nemotron 3 Super 120B A12B,W01B,fail,4096,819,False
+NVIDIA Nemotron 3 Super 120B A12B,W02A,output_limit,4096,4096,False
+NVIDIA Nemotron 3 Super 120B A12B,W02B,fail,8192,932,False
+NVIDIA Nemotron 3 Super 120B A12B,W03A,fail,4096,1372,False
+NVIDIA Nemotron 3 Super 120B A12B,W03B,output_limit,8192,8192,False
+NVIDIA Nemotron 3 Super 120B A12B,W04A,fail,8192,3286,False
+NVIDIA Nemotron 3 Super 120B A12B,W04B,fail,8192,3810,False
+NVIDIA Nemotron 3 Super 120B A12B,W05A,fail,4096,1744,False
+NVIDIA Nemotron 3 Super 120B A12B,W05B,fail,8192,1472,False
+NVIDIA Nemotron 3 Super 120B A12B,W06A,fail,4096,932,False
+NVIDIA Nemotron 3 Super 120B A12B,W06B,fail,8192,1643,False
+NVIDIA Nemotron 3 Super 120B A12B,W07A,pass,2048,128,False
+NVIDIA Nemotron 3 Super 120B A12B,W07B,fail,2048,44,False
+NVIDIA Nemotron 3 Super 120B A12B,W08A,pass,2048,141,False
+NVIDIA Nemotron 3 Super 120B A12B,W08B,pass,2048,183,False
+NVIDIA Nemotron 3 Super 120B A12B,W09A,fail,4096,349,False
+NVIDIA Nemotron 3 Super 120B A12B,W09B,fail,4096,965,False
+NVIDIA Nemotron 3 Super 120B A12B,W10A,fail,4096,29,False
+NVIDIA Nemotron 3 Super 120B A12B,W10B,pass,4096,7,False
+NVIDIA Nemotron 3 Super 120B A12B,W11A,pass,2048,56,False
+NVIDIA Nemotron 3 Super 120B A12B,W11B,pass,2048,61,False
+NVIDIA Nemotron 3 Super 120B A12B,W12A,fail,2048,79,False
+NVIDIA Nemotron 3 Super 120B A12B,W12B,pass,2048,56,False
+NVIDIA Nemotron 3 Super 120B A12B,W13A,fail,4096,608,False
+NVIDIA Nemotron 3 Super 120B A12B,W13B,fail,4096,1020,False
+NVIDIA Nemotron 3 Super 120B A12B,W14A,fail,4096,1827,False
+NVIDIA Nemotron 3 Super 120B A12B,W14B,fail,8192,828,False
+NVIDIA Nemotron 3 Super 120B A12B,W15A,output_limit,8192,8192,False
+NVIDIA Nemotron 3 Super 120B A12B,W15B,fail,4096,1523,False
+NVIDIA Nemotron 3 Super 120B A12B,W16A,fail,8192,2240,False
+NVIDIA Nemotron 3 Super 120B A12B,W16B,output_limit,8192,8192,False
+NVIDIA Nemotron 3 Super 120B A12B,W17A,fail,8192,1321,False
+NVIDIA Nemotron 3 Super 120B A12B,W17B,fail,8192,7031,False
+NVIDIA Nemotron 3 Super 120B A12B,W18A,fail,8192,1285,False
+NVIDIA Nemotron 3 Super 120B A12B,W18B,fail,8192,3820,False
+NVIDIA Nemotron 3 Super 120B A12B,W19A,pass,4096,85,False
+NVIDIA Nemotron 3 Super 120B A12B,W19B,pass,8192,2487,False
+NVIDIA Nemotron 3 Super 120B A12B,W20A,fail,4096,138,False
+NVIDIA Nemotron 3 Super 120B A12B,W20B,output_limit,4096,4096,False
+NVIDIA Nemotron 3 Super 120B A12B,W21A,fail,8192,1772,False
+NVIDIA Nemotron 3 Super 120B A12B,W21B,fail,8192,3386,False
+Nemotron Nano 3 30B,W01A,fail,4096,723,False
+Nemotron Nano 3 30B,W01B,fail,4096,650,False
+Nemotron Nano 3 30B,W02A,fail,4096,64,False
+Nemotron Nano 3 30B,W02B,fail,8192,1371,False
+Nemotron Nano 3 30B,W03A,fail,4096,717,False
+Nemotron Nano 3 30B,W03B,fail,8192,2361,False
+Nemotron Nano 3 30B,W04A,output_limit,8192,8192,False
+Nemotron Nano 3 30B,W04B,fail,8192,2022,False
+Nemotron Nano 3 30B,W05A,fail,4096,1220,False
+Nemotron Nano 3 30B,W05B,fail,8192,1337,False
+Nemotron Nano 3 30B,W06A,fail,4096,883,False
+Nemotron Nano 3 30B,W06B,fail,8192,3194,False
+Nemotron Nano 3 30B,W07A,fail,2048,125,False
+Nemotron Nano 3 30B,W07B,fail,2048,92,False
+Nemotron Nano 3 30B,W08A,fail,2048,128,False
+Nemotron Nano 3 30B,W08B,fail,2048,102,False
+Nemotron Nano 3 30B,W09A,fail,4096,345,False
+Nemotron Nano 3 30B,W09B,fail,4096,626,False
+Nemotron Nano 3 30B,W10A,fail,4096,29,False
+Nemotron Nano 3 30B,W10B,fail,4096,11,False
+Nemotron Nano 3 30B,W11A,pass,2048,48,False
+Nemotron Nano 3 30B,W11B,fail,2048,46,False
+Nemotron Nano 3 30B,W12A,fail,2048,157,False
+Nemotron Nano 3 30B,W12B,pass,2048,42,False
+Nemotron Nano 3 30B,W13A,fail,4096,581,False
+Nemotron Nano 3 30B,W13B,fail,4096,952,False
+Nemotron Nano 3 30B,W14A,fail,4096,312,False
+Nemotron Nano 3 30B,W14B,fail,8192,605,False
+Nemotron Nano 3 30B,W15A,fail,8192,1765,False
+Nemotron Nano 3 30B,W15B,fail,4096,486,False
+Nemotron Nano 3 30B,W16A,fail,8192,1836,False
+Nemotron Nano 3 30B,W16B,fail,8192,5297,False
+Nemotron Nano 3 30B,W17A,fail,8192,1538,False
+Nemotron Nano 3 30B,W17B,fail,8192,1619,False
+Nemotron Nano 3 30B,W18A,fail,8192,585,False
+Nemotron Nano 3 30B,W18B,fail,8192,2454,False
+Nemotron Nano 3 30B,W19A,fail,4096,146,False
+Nemotron Nano 3 30B,W19B,fail,8192,1586,False
+Nemotron Nano 3 30B,W20A,fail,4096,396,False
+Nemotron Nano 3 30B,W20B,fail,4096,766,False
+Nemotron Nano 3 30B,W21A,fail,8192,500,False
+Nemotron Nano 3 30B,W21B,fail,8192,318,False
+Mistral Large 3,W01A,fail,4096,794,False
+Mistral Large 3,W01B,fail,4096,1488,False
+Mistral Large 3,W02A,fail,4096,636,False
+Mistral Large 3,W02B,fail,8192,1225,False
+Mistral Large 3,W03A,fail,4096,553,False
+Mistral Large 3,W03B,fail,8192,4197,False
+Mistral Large 3,W04A,fail,8192,2159,False
+Mistral Large 3,W04B,fail,8192,2552,False
+Mistral Large 3,W05A,fail,4096,1111,False
+Mistral Large 3,W05B,fail,8192,1343,False
+Mistral Large 3,W06A,fail,4096,886,False
+Mistral Large 3,W06B,fail,8192,1509,False
+Mistral Large 3,W07A,fail,2048,251,False
+Mistral Large 3,W07B,fail,2048,69,False
+Mistral Large 3,W08A,fail,2048,240,False
+Mistral Large 3,W08B,pass,2048,344,False
+Mistral Large 3,W09A,fail,4096,370,False
+Mistral Large 3,W09B,fail,4096,1116,False
+Mistral Large 3,W10A,fail,4096,33,False
+Mistral Large 3,W10B,pass,4096,11,False
+Mistral Large 3,W11A,fail,2048,81,False
+Mistral Large 3,W11B,fail,2048,108,False
+Mistral Large 3,W12A,fail,2048,138,False
+Mistral Large 3,W12B,fail,2048,148,False
+Mistral Large 3,W13A,pass,4096,623,False
+Mistral Large 3,W13B,fail,4096,651,False
+Mistral Large 3,W14A,fail,4096,4003,False
+Mistral Large 3,W14B,fail,8192,910,False
+Mistral Large 3,W15A,fail,8192,1921,False
+Mistral Large 3,W15B,pass,4096,571,False
+Mistral Large 3,W16A,fail,8192,2172,False
+Mistral Large 3,W16B,fail,8192,6663,False
+Mistral Large 3,W17A,fail,8192,1763,False
+Mistral Large 3,W17B,fail,8192,2956,False
+Mistral Large 3,W18A,fail,8192,1503,False
+Mistral Large 3,W18B,fail,8192,2497,False
+Mistral Large 3,W19A,pass,4096,90,False
+Mistral Large 3,W19B,pass,8192,2327,False
+Mistral Large 3,W20A,fail,4096,270,False
+Mistral Large 3,W20B,fail,4096,483,False
+Mistral Large 3,W21A,fail,8192,1616,False
+Mistral Large 3,W21B,fail,8192,2108,False
+Gemma 3 27B IT,W01A,fail,4096,643,False
+Gemma 3 27B IT,W01B,fail,4096,1252,False
+Gemma 3 27B IT,W02A,fail,4096,171,False
+Gemma 3 27B IT,W02B,fail,8192,987,False
+Gemma 3 27B IT,W03A,fail,4096,401,False
+Gemma 3 27B IT,W03B,fail,8192,1915,False
+Gemma 3 27B IT,W04A,fail,8192,1556,False
+Gemma 3 27B IT,W04B,fail,8192,1564,False
+Gemma 3 27B IT,W05A,fail,4096,1107,False
+Gemma 3 27B IT,W05B,fail,8192,1552,False
+Gemma 3 27B IT,W06A,fail,4096,808,False
+Gemma 3 27B IT,W06B,fail,8192,1056,False
+Gemma 3 27B IT,W07A,fail,2048,46,False
+Gemma 3 27B IT,W07B,fail,2048,48,False
+Gemma 3 27B IT,W08A,fail,2048,268,False
+Gemma 3 27B IT,W08B,fail,2048,283,False
+Gemma 3 27B IT,W09A,fail,4096,428,False
+Gemma 3 27B IT,W09B,fail,4096,1131,False
+Gemma 3 27B IT,W10A,fail,4096,38,False
+Gemma 3 27B IT,W10B,pass,4096,13,False
+Gemma 3 27B IT,W11A,fail,2048,61,False
+Gemma 3 27B IT,W11B,fail,2048,61,False
+Gemma 3 27B IT,W12A,fail,2048,57,False
+Gemma 3 27B IT,W12B,fail,2048,53,False
+Gemma 3 27B IT,W13A,pass,4096,832,False
+Gemma 3 27B IT,W13B,fail,4096,599,False
+Gemma 3 27B IT,W14A,fail,4096,954,False
+Gemma 3 27B IT,W14B,fail,8192,914,False
+Gemma 3 27B IT,W15A,fail,8192,928,False
+Gemma 3 27B IT,W15B,pass,4096,530,False
+Gemma 3 27B IT,W16A,fail,8192,1316,False
+Gemma 3 27B IT,W16B,fail,8192,2147,False
+Gemma 3 27B IT,W17A,fail,8192,1304,False
+Gemma 3 27B IT,W17B,fail,8192,4136,False
+Gemma 3 27B IT,W18A,fail,8192,752,False
+Gemma 3 27B IT,W18B,fail,8192,2637,False
+Gemma 3 27B IT,W19A,fail,4096,202,False
+Gemma 3 27B IT,W19B,fail,8192,2666,False
+Gemma 3 27B IT,W20A,fail,4096,1188,False
+Gemma 3 27B IT,W20B,pass,4096,1284,False
+Gemma 3 27B IT,W21A,fail,8192,761,False
+Gemma 3 27B IT,W21B,fail,8192,1685,False
+DeepSeek V3.2,W01A,fail,4096,424,False
+DeepSeek V3.2,W01B,fail,4096,593,False
+DeepSeek V3.2,W02A,fail,4096,422,False
+DeepSeek V3.2,W02B,fail,8192,2600,False
+DeepSeek V3.2,W03A,fail,4096,110,False
+DeepSeek V3.2,W03B,fail,8192,5385,False
+DeepSeek V3.2,W04A,fail,8192,5568,False
+DeepSeek V3.2,W04B,fail,8192,4585,False
+DeepSeek V3.2,W05A,fail,4096,819,False
+DeepSeek V3.2,W05B,pass,8192,2284,False
+DeepSeek V3.2,W06A,fail,4096,625,False
+DeepSeek V3.2,W06B,fail,8192,2802,False
+DeepSeek V3.2,W07A,fail,2048,199,False
+DeepSeek V3.2,W07B,fail,2048,54,False
+DeepSeek V3.2,W08A,pass,2048,245,False
+DeepSeek V3.2,W08B,fail,2048,301,False
+DeepSeek V3.2,W09A,fail,4096,259,False
+DeepSeek V3.2,W09B,fail,4096,680,False
+DeepSeek V3.2,W10A,pass,4096,29,False
+DeepSeek V3.2,W10B,fail,4096,14,False
+DeepSeek V3.2,W11A,pass,2048,83,False
+DeepSeek V3.2,W11B,pass,2048,104,False
+DeepSeek V3.2,W12A,pass,2048,128,False
+DeepSeek V3.2,W12B,fail,2048,74,False
+DeepSeek V3.2,W13A,fail,4096,527,False
+DeepSeek V3.2,W13B,fail,4096,1272,False
+DeepSeek V3.2,W14A,fail,4096,913,False
+DeepSeek V3.2,W14B,fail,8192,867,False
+DeepSeek V3.2,W15A,fail,8192,4454,False
+DeepSeek V3.2,W15B,fail,4096,1656,False
+DeepSeek V3.2,W16A,fail,8192,3952,False
+DeepSeek V3.2,W16B,output_limit,8192,8192,False
+DeepSeek V3.2,W17A,fail,8192,3756,False
+DeepSeek V3.2,W17B,fail,8192,6851,False
+DeepSeek V3.2,W18A,fail,8192,2577,False
+DeepSeek V3.2,W18B,fail,8192,7004,False
+DeepSeek V3.2,W19A,pass,4096,83,False
+DeepSeek V3.2,W19B,pass,8192,2511,False
+DeepSeek V3.2,W20A,fail,4096,985,False
+DeepSeek V3.2,W20B,fail,4096,649,False
+DeepSeek V3.2,W21A,fail,8192,2189,False
+DeepSeek V3.2,W21B,fail,8192,4477,False
+Kimi K3.1,W01A,pass,4096,3538,False
+Kimi K3.1,W01B,pass,4096,3619,False
+Kimi K3.1,W02A,fail,4096,3463,False
+Kimi K3.1,W02B,output_limit,8192,8192,False
+Kimi K3.1,W03A,pass,4096,3345,False
+Kimi K3.1,W03B,output_limit,8192,8192,False
+Kimi K3.1,W04A,output_limit,8192,8192,False
+Kimi K3.1,W04B,output_limit,8192,8192,False
+Kimi K3.1,W05A,pass,4096,3904,False
+Kimi K3.1,W05B,pass,8192,8045,False
+Kimi K3.1,W06A,pass,4096,3469,False
+Kimi K3.1,W06B,output_limit,8192,8192,False
+Kimi K3.1,W07A,pass,2048,1645,False
+Kimi K3.1,W07B,pass,2048,402,False
+Kimi K3.1,W08A,pass,2048,1102,False
+Kimi K3.1,W08B,fail,2048,914,False
+Kimi K3.1,W09A,fail,4096,3345,False
+Kimi K3.1,W09B,pass,4096,2674,False
+Kimi K3.1,W10A,pass,4096,1002,False
+Kimi K3.1,W10B,pass,4096,107,False
+Kimi K3.1,W11A,pass,2048,230,False
+Kimi K3.1,W11B,pass,2048,292,False
+Kimi K3.1,W12A,pass,2048,501,False
+Kimi K3.1,W12B,pass,2048,236,False
+Kimi K3.1,W13A,pass,4096,851,False
+Kimi K3.1,W13B,output_limit,4096,4096,False
+Kimi K3.1,W14A,output_limit,4096,4096,False
+Kimi K3.1,W14B,pass,8192,7599,False
+Kimi K3.1,W15A,output_limit,8192,8192,False
+Kimi K3.1,W15B,output_limit,4096,4096,False
+Kimi K3.1,W16A,output_limit,8192,8192,False
+Kimi K3.1,W16B,output_limit,8192,8192,False
+Kimi K3.1,W17A,output_limit,8192,8192,False
+Kimi K3.1,W17B,output_limit,8192,8192,False
+Kimi K3.1,W18A,output_limit,8192,8192,False
+Kimi K3.1,W18B,output_limit,8192,8192,False
+Kimi K3.1,W19A,pass,4096,991,False
+Kimi K3.1,W19B,pass,8192,3528,False
+Kimi K3.1,W20A,pass,4096,1761,False
+Kimi K3.1,W20B,pass,4096,2353,False
+Kimi K3.1,W21A,output_limit,8192,8192,False
+Kimi K3.1,W21B,output_limit,8192,8192,False
+Qwen3 Next 80B A3B,W01A,fail,4096,642,False
+Qwen3 Next 80B A3B,W01B,fail,4096,655,False
+Qwen3 Next 80B A3B,W02A,fail,4096,2373,False
+Qwen3 Next 80B A3B,W02B,fail,8192,945,False
+Qwen3 Next 80B A3B,W03A,fail,4096,206,False
+Qwen3 Next 80B A3B,W03B,fail,8192,5815,False
+Qwen3 Next 80B A3B,W04A,fail,8192,3712,False
+Qwen3 Next 80B A3B,W04B,fail,8192,2474,False
+Qwen3 Next 80B A3B,W05A,fail,4096,1094,False
+Qwen3 Next 80B A3B,W05B,fail,8192,1645,False
+Qwen3 Next 80B A3B,W06A,fail,4096,939,False
+Qwen3 Next 80B A3B,W06B,fail,8192,1964,False
+Qwen3 Next 80B A3B,W07A,fail,2048,101,False
+Qwen3 Next 80B A3B,W07B,fail,2048,42,False
+Qwen3 Next 80B A3B,W08A,pass,2048,209,False
+Qwen3 Next 80B A3B,W08B,fail,2048,59,False
+Qwen3 Next 80B A3B,W09A,fail,4096,361,False
+Qwen3 Next 80B A3B,W09B,fail,4096,918,False
+Qwen3 Next 80B A3B,W10A,fail,4096,29,False
+Qwen3 Next 80B A3B,W10B,pass,4096,7,False
+Qwen3 Next 80B A3B,W11A,pass,2048,44,False
+Qwen3 Next 80B A3B,W11B,pass,2048,53,False
+Qwen3 Next 80B A3B,W12A,pass,2048,76,False
+Qwen3 Next 80B A3B,W12B,pass,2048,66,False
+Qwen3 Next 80B A3B,W13A,fail,4096,468,False
+Qwen3 Next 80B A3B,W13B,fail,4096,1050,False
+Qwen3 Next 80B A3B,W14A,fail,4096,1098,False
+Qwen3 Next 80B A3B,W14B,fail,8192,802,False
+Qwen3 Next 80B A3B,W15A,fail,8192,2808,False
+Qwen3 Next 80B A3B,W15B,fail,4096,448,False
+Qwen3 Next 80B A3B,W16A,fail,8192,2840,False
+Qwen3 Next 80B A3B,W16B,fail,8192,6159,False
+Qwen3 Next 80B A3B,W17A,fail,8192,2952,False
+Qwen3 Next 80B A3B,W17B,fail,8192,6022,False
+Qwen3 Next 80B A3B,W18A,fail,8192,2027,False
+Qwen3 Next 80B A3B,W18B,output_limit,8192,8192,False
+Qwen3 Next 80B A3B,W19A,pass,4096,82,False
+Qwen3 Next 80B A3B,W19B,pass,8192,1848,False
+Qwen3 Next 80B A3B,W20A,fail,4096,313,False
+Qwen3 Next 80B A3B,W20B,fail,4096,492,False
+Qwen3 Next 80B A3B,W21A,fail,8192,970,False
+Qwen3 Next 80B A3B,W21B,fail,8192,2539,False
+Gemini 4 Carbon,W01A,output_limit,4096,4096,True
+Gemini 4 Carbon,W01B,output_limit,4096,4096,True
+Gemini 4 Carbon,W02A,output_limit,4096,4096,True
+Gemini 4 Carbon,W02B,output_limit,8192,8192,False
+Gemini 4 Carbon,W03A,output_limit,4096,4096,True
+Gemini 4 Carbon,W03B,output_limit,8192,8192,True
+Gemini 4 Carbon,W04A,output_limit,8192,8192,True
+Gemini 4 Carbon,W04B,output_limit,8192,8192,True
+Gemini 4 Carbon,W05A,output_limit,4096,4096,True
+Gemini 4 Carbon,W05B,output_limit,8192,8192,True
+Gemini 4 Carbon,W06A,output_limit,4096,4096,True
+Gemini 4 Carbon,W06B,output_limit,8192,8192,False
+Gemini 4 Carbon,W07A,output_limit,2048,2048,True
+Gemini 4 Carbon,W07B,pass,2048,540,False
+Gemini 4 Carbon,W08A,pass,2048,609,False
+Gemini 4 Carbon,W08B,pass,2048,733,False
+Gemini 4 Carbon,W09A,output_limit,4096,4096,True
+Gemini 4 Carbon,W09B,output_limit,4096,4096,False
+Gemini 4 Carbon,W10A,pass,4096,843,False
+Gemini 4 Carbon,W10B,pass,4096,51,False
+Gemini 4 Carbon,W11A,pass,2048,148,False
+Gemini 4 Carbon,W11B,pass,2048,82,False
+Gemini 4 Carbon,W12A,pass,2048,547,False
+Gemini 4 Carbon,W12B,fail,2048,1283,False
+Gemini 4 Carbon,W13A,pass,4096,1406,False
+Gemini 4 Carbon,W13B,output_limit,4096,4096,True
+Gemini 4 Carbon,W14A,pass,4096,2362,False
+Gemini 4 Carbon,W14B,pass,8192,5483,False
+Gemini 4 Carbon,W15A,output_limit,8192,8192,True
+Gemini 4 Carbon,W15B,output_limit,4096,4096,True
+Gemini 4 Carbon,W16A,output_limit,8192,8192,True
+Gemini 4 Carbon,W16B,output_limit,8192,8192,True
+Gemini 4 Carbon,W17A,output_limit,8192,8192,True
+Gemini 4 Carbon,W17B,output_limit,8192,8192,True
+Gemini 4 Carbon,W18A,output_limit,8192,8192,True
+Gemini 4 Carbon,W18B,output_limit,8192,8192,True
+Gemini 4 Carbon,W19A,pass,4096,650,False
+Gemini 4 Carbon,W19B,pass,8192,3781,False
+Gemini 4 Carbon,W20A,pass,4096,2497,False
+Gemini 4 Carbon,W20B,pass,4096,1983,False
+Gemini 4 Carbon,W21A,pass,8192,7261,False
+Gemini 4 Carbon,W21B,output_limit,8192,8192,True
+Gemini 4 Hydrogen,W01A,output_limit,4096,4096,True
+Gemini 4 Hydrogen,W01B,output_limit,4096,4096,True
+Gemini 4 Hydrogen,W02A,output_limit,4096,4096,True
+Gemini 4 Hydrogen,W02B,output_limit,8192,8192,False
+Gemini 4 Hydrogen,W03A,output_limit,4096,4096,True
+Gemini 4 Hydrogen,W03B,output_limit,8192,8192,True
+Gemini 4 Hydrogen,W04A,output_limit,8192,8192,True
+Gemini 4 Hydrogen,W04B,output_limit,8192,8192,True
+Gemini 4 Hydrogen,W05A,output_limit,4096,4096,True
+Gemini 4 Hydrogen,W05B,output_limit,8192,8192,True
+Gemini 4 Hydrogen,W06A,output_limit,4096,4096,True
+Gemini 4 Hydrogen,W06B,output_limit,8192,8192,True
+Gemini 4 Hydrogen,W07A,pass,2048,1186,False
+Gemini 4 Hydrogen,W07B,pass,2048,685,False
+Gemini 4 Hydrogen,W08A,pass,2048,1720,False
+Gemini 4 Hydrogen,W08B,pass,2048,1455,False
+Gemini 4 Hydrogen,W09A,output_limit,4096,4096,True
+Gemini 4 Hydrogen,W09B,pass,4096,3417,False
+Gemini 4 Hydrogen,W10A,pass,4096,1459,False
+Gemini 4 Hydrogen,W10B,pass,4096,171,False
+Gemini 4 Hydrogen,W11A,pass,2048,345,False
+Gemini 4 Hydrogen,W11B,pass,2048,411,False
+Gemini 4 Hydrogen,W12A,pass,2048,691,False
+Gemini 4 Hydrogen,W12B,pass,2048,729,False
+Gemini 4 Hydrogen,W13A,pass,4096,1257,False
+Gemini 4 Hydrogen,W13B,output_limit,4096,4096,True
+Gemini 4 Hydrogen,W14A,pass,4096,2502,False
+Gemini 4 Hydrogen,W14B,pass,8192,4631,False
+Gemini 4 Hydrogen,W15A,output_limit,8192,8192,True
+Gemini 4 Hydrogen,W15B,output_limit,4096,4096,True
+Gemini 4 Hydrogen,W16A,output_limit,8192,8192,True
+Gemini 4 Hydrogen,W16B,output_limit,8192,8192,True
+Gemini 4 Hydrogen,W17A,output_limit,8192,8192,True
+Gemini 4 Hydrogen,W17B,output_limit,8192,8192,True
+Gemini 4 Hydrogen,W18A,output_limit,8192,8192,True
+Gemini 4 Hydrogen,W18B,output_limit,8192,8192,True
+Gemini 4 Hydrogen,W19A,pass,4096,859,False
+Gemini 4 Hydrogen,W19B,pass,8192,4321,False
+Gemini 4 Hydrogen,W20A,pass,4096,2686,False
+Gemini 4 Hydrogen,W20B,pass,4096,3734,False
+Gemini 4 Hydrogen,W21A,fail,8192,6827,False
+Gemini 4 Hydrogen,W21B,output_limit,8192,8192,True
+Gemini 4 Neon,W01A,output_limit,4096,4096,True
+Gemini 4 Neon,W01B,output_limit,4096,4096,True
+Gemini 4 Neon,W02A,output_limit,4096,4096,True
+Gemini 4 Neon,W02B,output_limit,8192,8192,True
+Gemini 4 Neon,W03A,output_limit,4096,4096,True
+Gemini 4 Neon,W03B,output_limit,8192,8192,True
+Gemini 4 Neon,W04A,output_limit,8192,8192,True
+Gemini 4 Neon,W04B,output_limit,8192,8192,True
+Gemini 4 Neon,W05A,output_limit,4096,4096,True
+Gemini 4 Neon,W05B,output_limit,8192,8192,True
+Gemini 4 Neon,W06A,output_limit,4096,4096,True
+Gemini 4 Neon,W06B,output_limit,8192,8192,True
+Gemini 4 Neon,W07A,pass,2048,1742,False
+Gemini 4 Neon,W07B,pass,2048,879,False
+Gemini 4 Neon,W08A,output_limit,2048,2048,True
+Gemini 4 Neon,W08B,pass,2048,1421,False
+Gemini 4 Neon,W09A,output_limit,4096,4096,True
+Gemini 4 Neon,W09B,output_limit,4096,4096,True
+Gemini 4 Neon,W10A,pass,4096,1991,False
+Gemini 4 Neon,W10B,pass,4096,212,False
+Gemini 4 Neon,W11A,pass,2048,349,False
+Gemini 4 Neon,W11B,pass,2048,447,False
+Gemini 4 Neon,W12A,pass,2048,726,False
+Gemini 4 Neon,W12B,pass,2048,1894,False
+Gemini 4 Neon,W13A,pass,4096,1270,False
+Gemini 4 Neon,W13B,output_limit,4096,4096,True
+Gemini 4 Neon,W14A,output_limit,4096,4096,False
+Gemini 4 Neon,W14B,pass,8192,5940,False
+Gemini 4 Neon,W15A,output_limit,8192,8192,True
+Gemini 4 Neon,W15B,output_limit,4096,4096,True
+Gemini 4 Neon,W16A,output_limit,8192,8192,True
+Gemini 4 Neon,W16B,output_limit,8192,8192,True
+Gemini 4 Neon,W17A,output_limit,8192,8192,True
+Gemini 4 Neon,W17B,output_limit,8192,8192,True
+Gemini 4 Neon,W18A,output_limit,8192,8192,True
+Gemini 4 Neon,W18B,output_limit,8192,8192,True
+Gemini 4 Neon,W19A,pass,4096,918,False
+Gemini 4 Neon,W19B,pass,8192,4881,False
+Gemini 4 Neon,W20A,output_limit,4096,4096,True
+Gemini 4 Neon,W20B,output_limit,4096,4096,True
+Gemini 4 Neon,W21A,output_limit,8192,8192,False
+Gemini 4 Neon,W21B,output_limit,8192,8192,True
