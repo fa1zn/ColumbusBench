@@ -6,23 +6,11 @@ How 18 AI models performed on 42 white-collar tasks, weighted by employment in t
 
 [Full-size chart](assets/columbusbench.png) · [PDF](assets/columbusbench.pdf) · [All 42 tasks](data/tasks.csv) · [Results](data/scores.csv) · [Methodology](docs/methodology.md)
 
-## How much of our work can AI do today?
+## What we found
 
-*From the ColumbusBench essay by Faizan Syed · General Arithmetic Research · December 2026*
+The best AI can already do most of the routine work in a Columbus office. When a job comes with clear information and clear rules, the leading model handled it. When the job was figuring out what went wrong or what to do next, it still needed a person.
 
-I gave 18 AI models two scheduling problems.
-
-The first was to find a time when two people could meet. Sixteen models passed.
-
-The second was to help a manufacturing supervisor whose team was two weeks behind. They were working ten hours a day, six days a week. When could they go back to four days without falling behind again?
-
-I gave each model the production data and asked for a plan. Ten responses failed the checks. Eight hit the output limit. None passed.
-
-Both assignments involved scheduling. I’d be considerably more interested in getting the second one right.
-
-I grew up in Columbus. When I think about what AI could do for my hometown, I keep coming back to a question that matters on both sides of a paycheck.
-
-**Which parts of the work would you trust it to do?**
+Full research: [How much office work can AI do? We tested it on Columbus jobs.](https://www.generalarithmetic.com/research/columbusbench/)
 
 ## Reading the chart
 
